@@ -4,17 +4,17 @@
 
 [完整详情与最新套餐](https://eoht.net/serve/airport/sogo) · [机场仓库汇总](https://github.com/vpnshow/airport-summary)
 
-Sogo云既有自研客户端，也提供可导入主流代理软件的机场订阅，常见叫法包括“Sogo云 VPN”“Sogo云梯子”和“Sogo云机场”。通用订阅包含多地区代理节点，页面同时整理周期套餐和一次性流量方案，可先按客户端偏好和实际用量选择。
-
 > [!NOTE]
 > **30 秒看懂 Sogo云**
 >
-> - **最低门槛**：60GB/月年付小包 ¥98；一次性流量包从 100GB 起。
-> - **核心特点**：VLESS、IPLC、自研客户端与通用订阅，全节点 1 倍率。
-> - **优惠与场景**：新用户可用 9 折码，月付小包与年付小包不参与；支持主流流媒体、AI 和多平台客户端。
+> [访问官网](https://eoht.net/serve/airport/sogo) · [查看套餐与优惠](#sogo-vpn-plans) · [查看测速与解锁](#sogo-speed-test) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
 >
-> [查看套餐与优惠](#sogo-vpn-plans) · [查看测速与解锁](#sogo-speed-test) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
+> - **入门方案**：年付小包 ¥98/年、60GB/月；另有从 100GB 起的一次性流量包，按使用频率和流量需求选择。
+> - **服务方式**：VLESS、IPLC，自研客户端与通用订阅并存，全节点 1 倍率，可按客户端偏好选择。
+> - **优惠限制**：新用户可用 9 折码，**月付小包与年付小包不参与**；支持主流流媒体与 AI，具体套餐和优惠条件见下方。
 >
+
+Sogo云既有自研客户端，也提供可导入主流代理软件的机场订阅，常见叫法包括“Sogo云 VPN”“Sogo云梯子”和“Sogo云机场”。通用订阅包含多地区代理节点，页面同时整理周期套餐和一次性流量方案，可先按客户端偏好和实际用量选择。
 
 <a id="sogo-official-website"></a>
 
