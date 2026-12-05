@@ -1,6 +1,6 @@
 <a id="sogo-vpn-review"></a>
 
-# Sogo云VPN官网注册地址｜真实测速｜价格与套餐详解
+# Sogo云机场VPN评测：官网入口、月付套餐与不限时流量包
 
 [完整详情与最新套餐](https://eoht.net/serve/airport/sogo) · [机场仓库汇总](https://github.com/vpnshow/airport-summary)
 
@@ -9,12 +9,12 @@
 >
 > <a href="https://eoht.net/serve/airport/sogo" target="_blank" rel="sponsored noreferrer">访问官网</a> · [查看套餐与优惠](#sogo-vpn-plans) · [查看测速与解锁](#sogo-speed-test) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
 >
-> - **入门方案**：年付小包 ¥98/年、60GB/月；另有从 100GB 起的一次性流量包，按使用频率和流量需求选择。
+> - **入门方案**：基础版 ¥25/月、120GB/月；年付小包 ¥98/年、60GB/月。另有一次性购买的不限时流量包，100GB 起。
 > - **服务方式**：VLESS、IPLC，自研客户端与通用订阅并存，全节点 1 倍率，可按客户端偏好选择。
-> - **优惠限制**：新用户可用 9 折码，**月付小包与年付小包不参与**；支持主流流媒体与 AI，具体套餐和优惠条件见下方。
+> - **新人优惠**：`SOGO10000` 享 9 折，适用年付套餐按年付标价再打 9 折，**月付小包与年付小包除外**。
 >
 
-Sogo云既有自研客户端，也提供可导入主流代理软件的机场订阅，常见叫法包括“Sogo云 VPN”“Sogo云梯子”和“Sogo云机场”。通用订阅包含多地区代理节点，页面同时整理周期套餐和一次性流量方案，可先按客户端偏好和实际用量选择。
+Sogo云机场提供 VLESS 订阅和 IPLC 线路。周期套餐按月给流量，不限时套餐则按总量扣减，用完即止。
 
 <a id="sogo-official-website"></a>
 
@@ -40,7 +40,7 @@ Sogo云既有自研客户端，也提供可导入主流代理软件的机场订�
 - 页面列出的解锁范围包括 **Netflix、Disney、HBO Max、HBO Go、YouTube、Spotify、Hulu、Instagram、X（Twitter）** 等流媒体。
 - 支持 **ChatGPT、Gemini 等 AI 工具**，也提供 TikTok 相关节点。
 - 支持 **iOS、macOS、Android、Windows、Linux** 所有平台和系统，多设备使用
-- 支持**Shadowrocket/Clash/v2rayN/v2rayNG/Surge/Quantumult X/Stash** 等客户端。
+- 通用订阅兼容 **Shadowrocket、Clash、v2rayN、v2rayNG、Surge、Quantumult X、Stash**。拿到订阅地址后，可[按设备查看客户端下载与导入教程](https://eoht.net/serve/antiwall/summary)。
 - 真人客服实时在线，可为新手用户排忧解难
 - 海外团队，专业运营，全天候维护。
 
@@ -54,7 +54,7 @@ Sogo云既有自研客户端，也提供可导入主流代理软件的机场订�
 >
 > - **新用户 9 折优惠码**：`SOGO10000`
 > - **适用条件**：限新用户首次加入，**月付小包与年付小包不可使用**。
-> - 季付**95**折/年付**85**折/2年付**8**折/3年付**7**折，配合优惠码后的实时价格以结算页为准
+> - **周期优惠**：季付 9.5 折、年付 8.5 折、两年付 8 折、三年付 7 折。符合新人优惠条件时，在表列年付价上再打 9 折，例如基础版年付 ¥250，用码后 ¥225。
 > - **新手建议**：轻度使用选**年付小包 / 不限时套餐-基础版**，日常流媒体与 AI 工具推荐**强化版**。
 >
 
@@ -115,7 +115,7 @@ Sogo云既有自研客户端，也提供可导入主流代理软件的机场订�
 
 自研客户端适合直接登录使用；通用订阅可导入 Shadowrocket、Clash、v2rayN 等客户端，适合希望自行管理规则和节点的人。
 
-还可比较[一翻云](https://eoht.net/serve/airport/1fly)和[星岛梦](https://eoht.net/serve/airport/xdm)，并查看[线路选择](https://eoht.net/serve/routes/selection)、[流媒体指南](https://eoht.net/streaming/summary)、[AI 指南](https://eoht.net/ai/summary)及[客户端教程](https://eoht.net/serve/antiwall/summary)。
+还可比较[一翻云](https://eoht.net/serve/airport/1fly)和[星岛梦](https://eoht.net/serve/airport/xdm)，并查看[线路选择](https://eoht.net/serve/routes/selection)、[流媒体指南](https://eoht.net/streaming/summary)及[AI 指南](https://eoht.net/ai/summary)。
 
 [立即购买 Sogo云套餐](https://eoht.net/serve/airport/sogo)
 
