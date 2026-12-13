@@ -10,8 +10,8 @@
 > <a href="https://eoht.net/serve/airport/sogo" target="_blank" rel="sponsored noreferrer">访问官网</a> · [查看套餐与优惠](#sogo-vpn-plans) · [查看测速与解锁](#sogo-speed-test) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
 >
 > - **入门方案**：基础版 ¥25/月、120GB/月；年付小包 ¥98/年、60GB/月。另有一次性购买的不限时流量包，100GB 起。
-> - **服务方式**：VLESS、IPLC，自研客户端与通用订阅并存，全节点 1 倍率，可按客户端偏好选择。
 > - **新人优惠**：`SOGO10000` 享 9 折，适用年付套餐按年付标价再打 9 折，**月付小包与年付小包除外**。
+> - **服务方式**：VLESS、IPLC，自研客户端与通用订阅并存，全节点 1 倍率，可按客户端偏好选择。
 >
 
 Sogo云机场提供 VLESS 订阅和 IPLC 线路。周期套餐按月给流量，不限时套餐则按总量扣减，用完即止。
